@@ -8,3 +8,6 @@ def sub(a, b):
 def mul(a, b):
     """Multiply a and b, return product"""
     return a*b
+
+def abs(a):
+    return abs(a)
