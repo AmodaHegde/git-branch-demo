@@ -10,4 +10,5 @@ def mul(a, b):
     return a*b
 
 def div(a,b):
+    """Divide a and b, and return the value"""
     return a/b;
