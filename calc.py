@@ -17,3 +17,5 @@ def div(a,b):
     """Divide a and b, and return the value"""
     return a/b;
 
+def pow(a,b):
+    return a**b;
