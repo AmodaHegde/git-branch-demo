@@ -12,3 +12,8 @@ def mul(a, b):
 def abs(a):
     """Implement absolute function, returns absolute value"""
     return abs(a)
+
+def div(a,b):
+    """Divide a and b, and return the value"""
+    return a/b;
+
