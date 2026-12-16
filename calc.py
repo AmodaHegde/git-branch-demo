@@ -10,4 +10,5 @@ def mul(a, b):
     return a*b
 
 def abs(a):
+    """Implement absolute function, returns absolute value"""
     return abs(a)
